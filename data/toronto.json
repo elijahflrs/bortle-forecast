@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T07:00:06Z",
+  "generated_at": "2026-12-17T09:02:49Z",
   "location": {
     "name": "Toronto",
     "lat": 43.67,
@@ -21,54 +21,18 @@
   "current": {
     "source": "ECCC citypage_weather s0000458",
     "station": "Toronto Pearson Int'l Airport",
-    "observed_at": "2026-12-17T06:00:00Z",
-    "condition": "Clear",
-    "temp_c": -2.4,
-    "dewpoint_c": -4.3,
-    "humidity_pct": 87,
-    "wind_kmh": 16.0,
+    "observed_at": "2026-12-17T09:00:00Z",
+    "condition": "Partly Cloudy",
+    "temp_c": -3.2,
+    "dewpoint_c": -4.8,
+    "humidity_pct": 89,
+    "wind_kmh": 9.0,
     "wind_gust_kmh": null,
-    "wind_dir": "WSW",
-    "pressure_kpa": 102.2,
-    "visibility_km": 24.1
+    "wind_dir": "SW",
+    "pressure_kpa": 102.3,
+    "visibility_km": 16.1
   },
   "hours": [
-    {
-      "time": "2026-12-17T06:00:00Z",
-      "seeing": 2,
-      "transparency": 3,
-      "cloud_pct": 0,
-      "cloud_low_pct": 0,
-      "cloud_mid_pct": 0,
-      "cloud_high_pct": 0,
-      "wind_kmh": 11.8,
-      "humidity_pct": 81,
-      "temp_c": -1.4
-    },
-    {
-      "time": "2026-12-17T07:00:00Z",
-      "seeing": 2,
-      "transparency": 3,
-      "cloud_pct": 3,
-      "cloud_low_pct": 0,
-      "cloud_mid_pct": 0,
-      "cloud_high_pct": 3,
-      "wind_kmh": 11.2,
-      "humidity_pct": 82,
-      "temp_c": -1.9
-    },
-    {
-      "time": "2026-12-17T08:00:00Z",
-      "seeing": 3,
-      "transparency": 3,
-      "cloud_pct": 17,
-      "cloud_low_pct": 0,
-      "cloud_mid_pct": 0,
-      "cloud_high_pct": 6,
-      "wind_kmh": 10.4,
-      "humidity_pct": 82,
-      "temp_c": -2.3
-    },
     {
       "time": "2026-12-17T09:00:00Z",
       "seeing": 3,
