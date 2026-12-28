@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T12:02:20Z",
+  "generated_at": "2026-12-28T15:02:14Z",
   "location": {
     "name": "Toronto",
     "lat": 43.67,
@@ -19,24 +19,6 @@
     }
   },
   "hours": [
-    {
-      "time": "2026-12-28T12:00:00Z",
-      "transparency": 0,
-      "cloud_pct": 69,
-      "temp_c": 1.6
-    },
-    {
-      "time": "2026-12-28T13:00:00Z",
-      "transparency": 1,
-      "cloud_pct": 17,
-      "temp_c": 1.2
-    },
-    {
-      "time": "2026-12-28T14:00:00Z",
-      "transparency": 0,
-      "cloud_pct": 38,
-      "temp_c": 1.2
-    },
     {
       "time": "2026-12-28T15:00:00Z",
       "transparency": 0,
